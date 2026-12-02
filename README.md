@@ -1,7 +1,9 @@
 <!--
 author:   LiaScript-Team
 email:    LiaScript@web.de
-version:  1.0.0
+version:  1.0.1
+repository: https://github.com/LiaPlayground/LiaAgent-demo0
+edit:     true
 language: de
 narrator: Deutsch Female
 comment:  Kurze Demo der Möglichkeiten des LiaAgent für die Projektleitung im Projektverbund.
